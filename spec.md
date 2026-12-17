@@ -48,3 +48,15 @@ La etiqueta con el titulo del deporte en la vista del calendario de debe de most
 
 ## Requisito 9:
 Se ha incluido un atributo en los partidos: rival. Es el equipo rival del partido. No es un dato obligatorio a la hora de cargar o editar el partido, pero tiene que aparecer el campo en el formulario. En el calendario debe de aparecer el nombre junto a la hora, ambos datos separados por un "vs". En el formulario, el campo para informar el rival debe de aparecer encima del lugar.
+
+## Requisito 10:
+Hay que añadir un filtro en la vista de calendario. Para ello, el titulo de la web se debe de mantener fijo en la ventana, y debajo suyo aparecer el filtro con los diferentes deportes a mostrar. El filtro será en horizontal los nombres de los deportes seguidos de un checkbox. Si el checkbox esta marcado, se muestra el deporte en el calendario. Si por el contrario no está marcado, el deporte no se muestra en el calendario. Por defecto, al entrar en la web, apareceran todos los deportes marcados para su visualización.
+
+## Requisto 11:
+Se debe de añadir un nuevo deporte, el nombre del deporte es "Athletic" y el color con el que se debe de mostrar es el rojo.
+
+## Requisto 12:
+Añadir una opcion de login para identificar al usuario. Hay que añadir un boton para hacer la auntentificación mediante la api de Google. Al lado del filtro o encima, añadir un boton para identificarte con la APi de google. 
+
+## Requisito 13:
+Añadir que para acceder a la parte de /admin, hay que estar logueado con Google (requisto 12) y tener un usuario concreto. Hay que ver como asignar esta informacion a la app.
